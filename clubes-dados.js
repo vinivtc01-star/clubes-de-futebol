@@ -719,7 +719,6 @@ const CLUBES = [
     { nome: "Mineros de Zacatecas", id: "mineros-de-zacatecas-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
     { nome: "Club Puebla", id: "club-puebla-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
     { nome: "Querétaro FC", id: "queretaro-fc-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
-    { nome: "Mazatlán FC", id: "mazatlan-fc-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
     { nome: "Veracruz", id: "veracruz-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
     { nome: "Lobos BUAP", id: "lobos-buap-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
     { nome: "Atlante", id: "atlante-mex", pais: "MEX", pagina: "america-norte-central-caribe.html" },
