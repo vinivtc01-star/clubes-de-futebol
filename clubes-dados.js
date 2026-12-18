@@ -780,7 +780,7 @@ const CLUBES = [
     { nome: "Guadalupe FC", id: "guadalupe-fc-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
     { nome: "AD Guanacasteca", id: "ad-guanacasteca-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
     { nome: "Uruguay de Coronado", id: "uruguay-de-coronado-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
-    { nome: "ADR Jicaral", id: "adr-jicaral-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
+    { nome: "Jicaral", id: "jicaral-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
     { nome: "Barrio México", id: "barrio-mexico-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
     { nome: "Santa Ana FC", id: "santa-ana-fc-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
     { nome: "Escorpiones de Belén FC", id: "escorpiones-de-belen-fc-crc", pais: "CRC", pagina: "america-norte-central-caribe.html" },
